@@ -3,10 +3,10 @@ Welcome to the WebApplication1 wiki!
 
 # Learning dotnet
 
-## TUTORIALS dotnet Core 2 
+## FULL TUTORIALS dotnet Core 2 
 
 * https://www.youtube.com/watch?v=4FrKuVvISVQ&list=PL0kIvpOlieSMxCFeJvjRV8GlLJ0VNx2LI
-* MODELOS: https://www.youtube.com/watch?v=GbI8tjVt2PM
+* https://www.youtube.com/watch?v=61I6Sdg6BVU&list=PLZPrWDz1MolpyHVSfsXez2KGjoM91XQtp
 
 ## REFERENCE:
 
