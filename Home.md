@@ -5,8 +5,7 @@ Welcome to the WebApplication1 wiki!
 
 ## TUTORIALS dotnet Core 2 
 
-* https://www.youtube.com/watch?v=4FrKuVvISVQ
-* https://www.youtube.com/watch?v=locq4dCmH-Q
+* https://www.youtube.com/watch?v=4FrKuVvISVQ&list=PL0kIvpOlieSMxCFeJvjRV8GlLJ0VNx2LI
 ## REFERENCE:
 
 https://w3shools.com/asp
